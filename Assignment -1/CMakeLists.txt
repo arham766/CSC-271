@@ -11,9 +11,6 @@ include_directories(
 
 set(GLFW_LIB "${CMAKE_SOURCE_DIR}/glfw-3.4.bin.WIN64/glfw-3.4.bin.WIN64/lib-mingw-w64/libglfw3.a")
 
-# If the above doesn't work, try these alternatives:
-# set(GLFW_LIB "${CMAKE_SOURCE_DIR}/glfw-3.4.bin.WIN64/lib-mingw/libglfw3.a")
-# set(GLFW_LIB "${CMAKE_SOURCE_DIR}/glfw-3.4.bin.WIN64/lib/libglfw3.a")
 
 add_library(glad ${CMAKE_SOURCE_DIR}/glad/src/glad.c)
 target_include_directories(glad PUBLIC ${CMAKE_SOURCE_DIR}/glad/include)
